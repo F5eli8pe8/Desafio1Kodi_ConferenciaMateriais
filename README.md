@@ -92,4 +92,4 @@ Interface Web (Lovable)
 
 ## 👤 Autor
 
-Felipe Souza — Aluno da Kodie Academy e do curso de Tecnólogo em Análise e Desenvolvimento de Sistemas (UNINTER)
+Valdenilson Felipe Souza Silva — Aluno da Kodie Academy e do curso de Tecnólogo em Análise e Desenvolvimento de Sistemas (UNINTER)
