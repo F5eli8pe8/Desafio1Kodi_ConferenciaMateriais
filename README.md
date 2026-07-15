@@ -1,6 +1,3 @@
-# Desafio1Kodi_ConferenciaMateriais
-A explicação da minha execução do desafio proprosto pela Kodi Academy
-
 # Conferência de Materiais com IA — Wilson Sons
 
 Projeto desenvolvido para o **Desafio 1** do curso de Programação com IA da **Kodie Academy**, em parceria com a **Wilson Sons**.
@@ -89,7 +86,13 @@ Interface Web (Lovable)
 - **Permissões de compartilhamento no Google Drive**: em uso real com desenhos confidenciais da Wilson Sons, a permissão de acesso ao link do arquivo (hoje configurada como "qualquer pessoa com o link", necessária para a IA acessar o conteúdo) deveria ser revisada para um modelo mais restrito, condicionado ao uso de Google Workspace corporativo
 - **Filtragem por disciplina no Jobbook**: caso o Jobbook completo do projeto seja usado (não apenas a amostra de tubulação), poderia ser adicionado um filtro por `FunctionCode`/`FunctionDescription` para otimizar a busca
 - **Formatação avançada do e-mail**: evolução do corpo do e-mail para um layout em tabela HTML, tornando a leitura de múltiplos itens ainda mais clara
+- **Remetente e entregabilidade do e-mail**: no ambiente de teste, os e-mails são enviados a partir de uma conta Gmail pessoal, o que pode fazer com que as mensagens caiam na caixa de **Spam** do destinatário — vale conferir essa pasta ao testar. Em produção, isso seria resolvido utilizando um domínio corporativo verificado (com SPF/DKIM configurados) ou um serviço de e-mail transacional (ex.: SendGrid, Amazon SES), que também permitiria usar um remetente oficial da Wilson Sons em vez de um e-mail pessoal
+
+## 🔗 Links do Projeto
+
+- **Aplicação (interface web):** [conferencia-materiais-ws.lovable.app](https://conferencia-materiais-ws.lovable.app)
 
 ## 👤 Autor
 
-Valdenilson Felipe Souza Silva — Aluno da Kodie Academy e do curso de Tecnólogo em Análise e Desenvolvimento de Sistemas (UNINTER)
+Felipe Souza — Aluno da Kodie Academy e do curso de Tecnólogo em Análise e Desenvolvimento de Sistemas (UNINTER)
+[GitHub: @F5eli8pe8](https://github.com/F5eli8pe8)
